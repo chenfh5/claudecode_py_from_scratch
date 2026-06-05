@@ -1,1 +1,2 @@
-# claudecode_py_from_scratch
+# Claude Code Full End-to-End Flow (From Scratch)
+贪吃蛇
